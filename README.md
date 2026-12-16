@@ -31,6 +31,12 @@
 ---
 
 ## 🚀 Projects Highlights
+### ✅ [TaskFlow — MERN Task Management System](https://github.com/Govindnaik-123/Task-Management-System)
+> Full-stack task management web app with live dashboard statistics, priority & deadline tracking, status filtering, and MongoDB persistence.
+
+* **Core Features**: Create, edit, delete (with confirmation), mark completed, filter by status (`Pending`, `In Progress`, `Completed`), and case-insensitive search.
+* **Tech Stack & Testing**: React.js, Tailwind CSS, Node.js, Express.js, MongoDB Atlas (Mongoose), verified with Jest, Supertest, Vitest, and Playwright E2E tests.
+
 ### 🇮🇳 IndianTravel - AI-Powered Tourism Platform
 > An emotion-driven, AI-powered web application that recommends Indian tourism destinations based on the user's mood, current season, budget preferences, and travel style.
 
